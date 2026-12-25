@@ -74,7 +74,7 @@
 
   /* ---------- theme and width inside the tool frame ---------- */
   var DARK = "html{color-scheme:dark}\nbody{background:#08111f!important;color:#dbe6f5!important}\nh1{color:#e6eefb!important;border-bottom-color:#2b3b55!important}\nh2{background-color:#16243c!important;color:#dbe6f5!important;border-right-color:#60a5fa!important}\nh3,summary,.profile-grid{color:#9dc0f0!important}\nth,td{border-color:#2b3b55!important}\nth{background-color:#16243c!important;color:#dbe6f5!important}\n.notes-area{background-color:#0f172a!important;border-color:#2b3b55!important;color:#dbe6f5!important}\n.line{border-bottom-color:#4a5f80!important;color:#e6eefb!important}\n.line input{color:#e6eefb!important}\n.bmi-card{background:#0f172a!important;border-color:#2b3b55!important}";
-  var FIT = "@media(max-width:700px){\n  form{max-width:100%;padding:16px 12px 44px}\n  h1{font-size:20px}\n  .header-info>div{width:100%}\n  .profile-grid .line{flex:1 1 100%;max-width:100%}\n  .line{max-width:100%}\n  .profile-grid>div{gap:6px 8px}\n  th,td{padding:7px}\n  table{font-size:9.5pt}\n  .notes-area{height:170px}\n  .bmi-card iframe{height:470px!important}\n}";
+  var FIT = "@media(max-width:700px){\n  form{max-width:100%;padding:16px 12px 44px}\n  h1{font-size:20px}\n  .header-info>div{width:100%}\n  .header-info .line{width:100%!important;max-width:100%!important}\n  .header-info input{width:100%;max-width:100%;min-width:0}\n  .profile-grid .line{flex:1 1 100%;max-width:100%}\n  .line{max-width:100%}\n  .profile-grid>div{gap:6px 8px}\n  th,td{padding:7px}\n  table{font-size:9.5pt}\n  .notes-area{height:170px}\n  .bmi-card iframe{height:470px!important}\n}";
 
   function inject(doc) {
     var de = doc.documentElement;
